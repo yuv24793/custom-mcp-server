@@ -1,0 +1,18 @@
+{
+  "name": "Weather MCP Server Test",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ]
+    }
+  },
+  "postCreateCommand": "npm install",
+  "waitFor": "postCreateCommand",
+  "remoteUser": "node"
+}

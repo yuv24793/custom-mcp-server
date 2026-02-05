@@ -1,0 +1,11 @@
+{
+	"[python]": {
+		"defaultInterpreterPath": "/usr/local/bin/python"
+	},
+	"modelContextProtocol.mcpServers": {
+		"weather": {
+			"command": "npx",
+			"args": ["-y", "@yuv24793/mcp-weather-server"]
+		}
+	}
+}

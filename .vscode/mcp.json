@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"io.github.yuv24793/weather": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"@yuv24793/mcp-weather-server@1.0.2"
+			],
+			"gallery": "https://registry.modelcontextprotocol.io",
+			"version": "1.0.2"
+		}
+	},
+	"inputs": []
+}

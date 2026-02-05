@@ -1,0 +1,27 @@
+{
+	"name": "Node.js & TypeScript",
+	"image": "mcr.microsoft.com/devcontainers/typescript-node:1-20-bullseye",
+	"features": {
+		"ghcr.io/devcontainers-contrib/features/aws-cdk": {},
+		"ghcr.io/devcontainers/features/aws-cli": {}
+	},
+
+	"postCreateCommand": "npm install",
+	"waitFor": "postCreateCommand",
+
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"GitHub.copilot",
+				"GitHub.copilot-chat"
+			],
+			"settings": {
+				"[python]": {
+					"defaultInterpreterPath": "/usr/local/bin/python"
+				}
+			}
+		}
+	},
+
+	"remoteUser": "node"
+}
